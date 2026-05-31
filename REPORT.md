@@ -74,3 +74,4 @@ Application source code:
 https://github.com/PR-ULFRI/dn26-4-jevtic-v.git
 
 Deployed application:
+https://movielens-jevtic.streamlit.app
