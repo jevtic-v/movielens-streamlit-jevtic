@@ -1,0 +1,9 @@
+.idea/
+__pycache__/
+*.pyc
+
+user_data/
+
+data/ml-32m/ratings.csv
+data/ml-32m/tags.csv
+data/cast.csv
