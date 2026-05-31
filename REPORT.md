@@ -71,6 +71,6 @@ Install the required packages:
 pip install -r requirements.txt
 ```
 Application source code:
-
+https://github.com/PR-ULFRI/dn26-4-jevtic-v.git
 
 Deployed application:
